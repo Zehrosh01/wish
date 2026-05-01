@@ -22,6 +22,6 @@ export const questions: Question[] = [
     id: 3,
     question: "25% coal kiske state se aata h? 😉",
     answer: ["Murgi"],
-    hint: "obiviously huhhh ",
+    hint: "kal maine chickku korma khaya",
   }
 ];
