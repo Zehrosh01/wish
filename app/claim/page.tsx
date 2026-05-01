@@ -316,10 +316,10 @@ export default function ClaimGiftPrank() {
                   Okay, the jokes and pranks are officially over! 
                 </p>
                 <p>
-                  I wanted to build this for you because you deserve something completely unique today. 
-                  [ye be-KHudii ye labo.n kii ha.nsii mubaarak ho
-tumhe.n ye saalgirah kii KHushii mubaarak ho
-..]
+                  I wanted to build this for you because you deserve something completely unique today. <br />
+                  ye be-khudii ye labon kii hansii mubaarak ho
+tumhen ye saalgirah kii KHushii mubaarak ho
+..
                 </p>
                 <p>
                   Thank you for being you. Have the most amazing birthday ever.

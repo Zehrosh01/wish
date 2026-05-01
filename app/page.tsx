@@ -212,21 +212,21 @@ export default function EscapeRoom() {
               
               <div className="text-zinc-300 text-lg leading-relaxed mb-8 space-y-4 text-left">
                 <p>
-                  You successfully bypassed the security protocols. 
+                  You successfully bypassed the protocols. 
                 </p>
                 <p>
-                  I wanted to build something completely unique to celebrate you today. [hasiin chehre kii taabindagii mubaarak ho
+                   Build something to wish you today. <br /> hasiin chehre kii taabindagii mubaarak ho
 tujhe ye saal-girah kii KHushii mubaarak ho
-..]
+..
                 </p>
                 <p>
-                  Hope you have the most amazing day!
+                  Hope you had the most amazing day!
                 </p>
               </div>
 
               <div className="border-t border-zinc-800 pt-8 mt-8">
                 <p className="text-sm font-medium text-zinc-500 uppercase tracking-widest mb-4">
-                  Payload Unlocked
+                  Unlocked
                 </p>
                 <a 
                   href="/claim" 
